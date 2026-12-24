@@ -1,0 +1,7 @@
+target	platform	proj	unit	vect_mul	vect_mul_mean
+gf264_sfafft	ref	hqc-1	cycles	1659375	1.65956e+06
+gf264_sfafft	ref	hqc-3	cycles	3967875	3.9713e+06
+gf264_sfafft	ref	hqc-5	cycles	7575322	7.57452e+06
+gf256x2_sfafft	ref	hqc-1	cycles	3058425	3.06168e+06
+gf256x2_sfafft	ref	hqc-3	cycles	7041510	7.04383e+06
+gf256x2_sfafft	ref	hqc-5	cycles	10788570	1.07924e+07

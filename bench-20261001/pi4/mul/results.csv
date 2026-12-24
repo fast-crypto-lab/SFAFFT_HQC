@@ -1,0 +1,7 @@
+target,platform,proj,unit,vect_mul,vect_mul_mean
+gf256x2_sfafft,neon,hqc-1,cycles,197289,198194
+gf256x2_sfafft,neon,hqc-3,cycles,459632,460823
+gf256x2_sfafft,neon,hqc-5,cycles,731651,733264
+hqc_official,neon,hqc-1,cycles,299684,300436
+hqc_official,neon,hqc-3,cycles,913345,914865
+hqc_official,neon,hqc-5,cycles,2286519,2.29038e+06

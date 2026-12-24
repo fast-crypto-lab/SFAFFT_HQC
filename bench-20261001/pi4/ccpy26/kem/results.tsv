@@ -1,0 +1,4 @@
+target	platform	proj	unit	keygen	encaps	decaps	keygen_mean	encaps_mean	decaps_mean
+ccpy26	neon	hqc-1	cycles	457095	799098	1410093	470808.7	821185.3	1462485.3
+ccpy26	neon	hqc-3	cycles	1073119	1905531	3156098	1074278.0	1913950.0	3157324.3
+ccpy26	neon	hqc-5	cycles	1902128	3338181	5611053	1928079.7	3362400.3	5664557.0

@@ -1,0 +1,7 @@
+benchmark for gf2x [35851] bits ->[561] u64 
+
+===========  benchmark vect_mul()  ================
+
+result:  92882.276000 /1000 (92613,92791,92976)
+
+XX: b09e

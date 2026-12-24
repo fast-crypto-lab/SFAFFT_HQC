@@ -1,0 +1,7 @@
+target	platform	proj	unit	vect_mul	vect_mul_mean
+gf264_sfafft	neon_pmull64	hqc-1	cycles	28893	28953.3
+gf264_sfafft	neon_pmull64	hqc-3	cycles	69732	69883
+gf264_sfafft	neon_pmull64	hqc-5	cycles	117611	117901
+hqc_official	neon_pmull64	hqc-1	cycles	31487	31566.6
+hqc_official	neon_pmull64	hqc-3	cycles	94101	94153.4
+hqc_official	neon_pmull64	hqc-5	cycles	237141	237215

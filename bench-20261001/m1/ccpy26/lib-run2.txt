@@ -1,0 +1,18 @@
+benchmark fafft_polymul( [16384] bits:[256]xu64 ) [1000].
+benchmark: 29164 (cycles, avg. of 1000): 29475 29050 28881 29359 29007 28954
+pointmul : 820 (cycles, avg. of 1000): 821 817 821 820 820 818
+ibtfy    : 3296 (cycles, avg. of 1000): 3298 3289 3287 3298 3286 3300
+decode   : 2971 (cycles, avg. of 1000): 2981 2978 2948 2980 2946 2949
+ibc      : 5134 (cycles, avg. of 1000): 5098 5086 5115 5101 5093 5115
+benchmark fafft_polymul( [32768] bits:[512]xu64 ) [1000].
+benchmark: 60611 (cycles, avg. of 1000): 60065 60717 60701 60235 60273 60180
+pointmul : 1492 (cycles, avg. of 1000): 1490 1493 1489 1492 1489 1490
+ibtfy    : 6950 (cycles, avg. of 1000): 6918 6936 6986 6951 6930 6957
+decode   : 5759 (cycles, avg. of 1000): 5751 5768 5775 5744 5738 5744
+ibc      : 11235 (cycles, avg. of 1000): 11214 11210 11242 11223 11233 11197
+benchmark fafft_polymul( [65536] bits:[1024]xu64 ) [1000].
+benchmark: 128788 (cycles, avg. of 1000): 128008 128628 127885 128657 128491 128339
+pointmul : 2844 (cycles, avg. of 1000): 2833 2834 2833 2833 2837 2834
+ibtfy    : 15267 (cycles, avg. of 1000): 15184 15298 15203 15232 15183 15189
+decode   : 11363 (cycles, avg. of 1000): 11336 11373 11331 11365 11334 11332
+ibc      : 23494 (cycles, avg. of 1000): 23456 23464 23470 23447 23436 23456

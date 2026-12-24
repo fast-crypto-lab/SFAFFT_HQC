@@ -1,0 +1,4 @@
+target	platform	proj	unit	vect_mul	vect_mul_mean
+ccpy26	neon_pmull64	hqc-1	cycles	37278	37294.7
+ccpy26	neon_pmull64	hqc-3	cycles	92791	92855.3
+ccpy26	neon_pmull64	hqc-5	cycles	129594	129647.7

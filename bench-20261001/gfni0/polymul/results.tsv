@@ -1,0 +1,11 @@
+library	platform	length	unit	bitmul	inp_tr	bitmul_mean	inp_tr_mean
+gf264_sfafft	avx2	256	cycles	40995	9405	41388	9498.49
+gf264_sfafft	avx2	280	cycles	45945	10327	46427	10431
+gf264_sfafft	avx2	512	cycles	88492	21240	89054.2	21358.3
+gf264_sfafft	avx2	576	cycles	106290	23085	107023	23184.8
+gf264_sfafft	avx2	1024	cycles	188055	46080	189224	46092.9
+gf256x2_sfafft	gfni	256	cycles	16380	3443	16601.3	3450.16
+gf256x2_sfafft	gfni	280	cycles	20790	3983	21084.9	4047.36
+gf256x2_sfafft	gfni	512	cycles	38295	6367	38630.7	6420.03
+gf256x2_sfafft	gfni	576	cycles	54585	7335	55039	7387.81
+gf256x2_sfafft	gfni	1024	cycles	87638	11543	88411.1	11617.8

@@ -1,0 +1,7 @@
+target	platform	proj	unit	keygen	encaps	decaps	keygen_mean	encaps_mean	decaps_mean
+gf264_sfafft	neon_pmull64	hqc-1	cycles	70562	142141	266511	70693.5	142607	266991
+gf264_sfafft	neon_pmull64	hqc-3	cycles	164559	326478	569666	164711	326533	569826
+gf264_sfafft	neon_pmull64	hqc-5	cycles	290680	563518	997218	291116	564127	997532
+hqc_official	neon_pmull64	hqc-1	cycles	72832	154379	285254	73132.6	154600	285068
+hqc_official	neon_pmull64	hqc-3	cycles	187508	392999	672032	187678	393178	672254
+hqc_official	neon_pmull64	hqc-5	cycles	414190	836351	1401623	414417	836473	1.40192e+06

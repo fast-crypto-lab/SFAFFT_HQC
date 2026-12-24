@@ -1,0 +1,4 @@
+library	platform	length	unit	bitmul	inp_tr	bitmul_mean	inp_tr_mean
+ccpy26	neon	256	cycles	291753		292926.0	
+ccpy26	neon	512	cycles	613907		617329.7	
+ccpy26	neon	1024	cycles	1322981		1326058.3	

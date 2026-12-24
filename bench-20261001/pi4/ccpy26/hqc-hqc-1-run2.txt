@@ -1,0 +1,19 @@
+
+*********************
+**** HQC-128-128 ****
+*********************
+
+N: 17669   N1: 46   N2: 384   OMEGA: 66   OMEGA_R: 75   Failure rate: 2^-128   Sec: 128 bits
+ PK: 2241:2241 bytes SK: 2321:2321 bytesCPK: 19009 bytesCSK: 27665 bytes
+
+
+secret1: 90207938e3c53f1111cc5ebb183ee886029e22542b4e9c69c7ff8b19a36598
+secret2: 90207938e3c53f1111cc5ebb183ee886029e22542b4e9c69c7ff8b19a36598
+
+TEST [1000] PASSED
+    keygen cycles = 478375
+       enc cycles = 831512
+       dec cycles = 1492664
+  c_keygen cycles = 605627
+     c_enc cycles = 629133
+     c_dec cycles = 1145483

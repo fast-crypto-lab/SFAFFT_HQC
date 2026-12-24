@@ -1,0 +1,6 @@
+library,platform,length,unit,bitmul,inp_tr,bitmul_mean,inp_tr_mean
+gf264_sfafft,neon_pmull64,256,cycles,24777,6286,24783.8,6270.95
+gf264_sfafft,neon_pmull64,280,cycles,28319,6661,28364.3,6661.09
+gf264_sfafft,neon_pmull64,512,cycles,54615,14470,54640.6,14452
+gf264_sfafft,neon_pmull64,576,cycles,68152,14913,68148.7,14901.4
+gf264_sfafft,neon_pmull64,1024,cycles,115832,30978,115919,31045.9

@@ -1,0 +1,19 @@
+
+*********************
+**** HQC-192-192 ****
+*********************
+
+N: 35851   N1: 56   N2: 640   OMEGA: 100   OMEGA_R: 114   Failure rate: 2^-192   Sec: 192 bits
+ PK: 4514:4514 bytes SK: 4602:4602 bytesCPK: 38306 bytesCSK: 55802 bytes
+
+
+secret1: 839b1785228d302850b9db68a0d59be1f7871d296c8b8536fca07aff2e80
+secret2: 839b1785228d302850b9db68a0d59be1f7871d296c8b8536fca07aff2e80
+
+TEST [1000] PASSED
+    keygen cycles = 1075104
+       enc cycles = 1905531
+       dec cycles = 3158497
+  c_keygen cycles = 1282709
+     c_enc cycles = 1450824
+     c_dec cycles = 2403482

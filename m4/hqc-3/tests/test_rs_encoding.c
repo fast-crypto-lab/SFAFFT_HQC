@@ -1,0 +1,92 @@
+
+#include "stdio.h"
+#include "string.h"
+#include "rs_encoding.h"
+
+static const uint32_t rs_gen_mat_r32[8*24] = {
+0x18efd82d,0x281b68fd,0xd2a3326b,0x9ee086e3, 0x019e0d77,0x2b52a4ee,0x8ef6e80f,0xe81dbd32,
+0xda90ad30,0x44783abb,0xfd76ccca,0xb27f840e, 0x765f0bce,0x28d708a1,0x827de59a,0xf7e70929,
+0xb02f0d6c,0x181ed060,0x5355792b,0x4112106f, 0xa8352906,0xb33bc703,0x88b0e73c,0x9a259831,
+0xde3946c6,0x109227f8,0xf2f2fdec,0x0a618691, 0xaf316a16,0x86f26906,0xfdb8e9f6,0xf0a1305e,
+0x5173c9af,0x2a4296ad,0xd32ac173,0xa28a3af3, 0xc1a9d2e6,0x47f93b6a,0xc04429bf,0x7e4ffbd0,
+0x1705cc37,0xee70f7d2,0x62c947f2,0x06461b2d, 0xd75eaafb,0xd7820573,0x7bff14f7,0xe404a5f4,
+0x90347ef1,0xd253cfdc,0x26c410c2,0xd2162c5e, 0xba3edb08,0x118976cb,0x8d9d8922,0x7a638099,
+0x3029d583,0x5f453bc0,0xe3ae3ebb,0xd8f79473, 0x4415704a,0x0b9a0e97,0xa0a00e9d,0x4f0b2271,
+0xef0c3b39,0x122cbdf3,0xcaaeb4f3,0xdaff9859, 0x5a5d6693,0x1c3ef7d2,0x095eb4b9,0x228a98af,
+0x1b549693,0x15cca2de,0x48369925,0xf4144520, 0x7f6d3472,0x61c1be17,0x4fee38ff,0x0b25f663,
+0xbc916802,0xe95701ba,0x8310fed7,0x2f2bf33b, 0x660f0df2,0xf9e2af73,0x65dcc908,0x13393894,
+0x2412769d,0x9581cccd,0xdae486aa,0x8168242d, 0x1ca73595,0x1510100f,0x5b150b18,0x3ad25134,
+0x5864bd0c,0x5fc835c5,0x7d974a23,0xf25dfded, 0x9daf8a95,0x80c5b834,0x0869ac7e,0x66c9f3bb,
+0x5d0ce0a8,0x83a6360b,0xa0d19d06,0x4074c95e, 0xc9976117,0x24e2804a,0x5a42e0b8,0x572950b6,
+0x97449fa6,0x1654df4e,0xca9e83ae,0xc85779c7, 0xc0dd83b7,0xab53f13a,0xe788a41e,0x35ddc1df,
+0x86113aba,0x0f42d404,0xddad5dd3,0xb4c9e625, 0xe860e31b,0x572d9f7b,0x1cdd1b95,0xd8e28d14,
+0x9e883913,0xce2e8c98,0x0d227df2,0xa4e8c7a6, 0xb88e0a81,0xd4373682,0xb1fe15eb,0x629d0eb2,
+0xd113b81c,0xc573d61e,0x7a508426,0xb7e9a085, 0xec554180,0x7a399cf0,0xcf04f2d0,0x84a097c7,
+0xefa953b7,0x6abb9d7d,0x5e71d6d7,0x035e9315, 0xd1ab7a73,0xb1bbbe79,0x469b7a95,0x0ac5f13f,
+0x59bb942f,0xb673cab3,0x16fc3ec3,0xfb1d40ce, 0xa1df0172,0xa8b06533,0x9e684bd7,0x1b23d9af,
+0xcec5d5e8,0xec92a293,0xe8551f8a,0x338895f3, 0xc42fddde,0x027019eb,0xeb74c731,0x33dbeb42,
+0x57039e54,0x39656469,0xc0dcd54e,0x085fe177, 0x1c5da4cf,0x8e34b121,0xe3b07e1e,0x9486b9b4,
+0x62d91a5d,0xc6a42490,0x73c2b9d5,0xa0b9e939, 0xc95be5ef,0x36dffdcf,0xfacc9291,0x0a269d14,
+0x29f27e2f,0xa9ca273e,0xa5933c6f,0x1c676ce3, 0x51409dd1,0xccf3d32b,0xc9804f50,0xf84ff213,
+};
+
+
+#define TEST_FUNC   rs_encode_56_24
+#define GENMAT   rs_gen_mat_r32
+
+#define N 56
+#define K 24
+#define P (N - K)
+#define P_U32 ((P + 3) / 4)
+
+int main(void) {
+    uint8_t mesg[K];
+    uint8_t codeword[N];
+    int all_passed = 1;
+
+    printf("Starting RS (%d/%d) Encode Test (Weight-1 Vectors)...\n\n", N, K);
+
+    for (int i = 0; i < K; i++) {
+        memset(mesg, 0, K);
+        mesg[i] = 1;
+
+        TEST_FUNC(codeword, mesg);
+
+        const uint8_t *expected_parity = (const uint8_t *)&GENMAT[i * P_U32];
+        
+        int match = 1;
+        for (int j = 0; j < P; j++) {
+            if (codeword[j] != expected_parity[j]) {
+                match = 0;
+                break;
+            }
+        }
+        
+        for (int j = 0; j < K; j++) {
+            if (codeword[P + j] != mesg[j]) {
+                match = 0;
+                break;
+            }
+        }
+
+        if (match) {
+            printf("[Test %02d] PASS (Input: 1 at index %d)\n", i, i);
+        } else {
+            printf("[Test %02d] FAIL!\n", i);
+            printf("  Expected Parity: ");
+            for(int k=0; k<P; k++) printf("%02x ", expected_parity[k]);
+            printf("\n  Actual Parity:   ");
+            for(int k=0; k<P; k++) printf("%02x ", codeword[k]);
+            printf("\n");
+            all_passed = 0;
+        }
+    }
+
+    if (all_passed) {
+        printf("\nALL TESTS PASSED SUCCESSFULLY!\n");
+    } else {
+        printf("\nSOME TESTS FAILED. PLEASE CHECK YOUR IMPLEMENTATION.\n");
+    }
+
+    return all_passed ? 0 : 1;
+}

@@ -1,0 +1,6 @@
+library	platform	length	unit	bitmul	inp_tr	bitmul_mean	inp_tr_mean
+gf256x2_sfafft	neon	256	cycles	159932	31926	160368	31972.6
+gf256x2_sfafft	neon	280	cycles	193909	35995	194308	36015.1
+gf256x2_sfafft	neon	512	cycles	333633	53895	334244	53982.8
+gf256x2_sfafft	neon	576	cycles	452694	60912	453676	60991.6
+gf256x2_sfafft	neon	1024	cycles	724431	102881	725378	102998

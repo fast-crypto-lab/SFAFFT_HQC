@@ -1,0 +1,7 @@
+target,platform,proj,unit,keygen,encaps,decaps,keygen_mean,encaps_mean,decaps_mean
+gf256x2_sfafft,neon,hqc-1,cycles,315916,576407,1034444,316868,577509,1.03657e+06
+gf256x2_sfafft,neon,hqc-3,cycles,741693,1373298,2284133,744125,1.37663e+06,2.28791e+06
+gf256x2_sfafft,neon,hqc-5,cycles,1246528,2315681,3887677,1.24987e+06,2.322e+06,3.89043e+06
+hqc_official,neon,hqc-1,cycles,416478,816487,1389195,417803,818223,1.39174e+06
+hqc_official,neon,hqc-3,cycles,1197629,2342006,3738013,1.19932e+06,2.34477e+06,3.73774e+06
+hqc_official,neon,hqc-5,cycles,2802628,5526028,8680967,2.80639e+06,5.5272e+06,8.68712e+06

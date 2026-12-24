@@ -1,0 +1,6 @@
+benchmark for gf2x [57637] bits ->[901] u64 
+
+===========  benchmark vect_mul()  ================
+
+  vect_mul cycles = 1329637
+XX: d0f8

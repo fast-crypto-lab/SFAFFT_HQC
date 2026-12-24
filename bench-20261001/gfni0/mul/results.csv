@@ -1,0 +1,10 @@
+target,platform,proj,unit,vect_mul,vect_mul_mean
+gf264_sfafft,avx2,hqc-1,cycles,47317,47794.3
+gf264_sfafft,avx2,hqc-3,cycles,108112,108886
+gf264_sfafft,avx2,hqc-5,cycles,193185,194443
+gf256x2_sfafft,avx2gfni,hqc-1,cycles,21308,21478.6
+gf256x2_sfafft,avx2gfni,hqc-3,cycles,55237,55724.7
+gf256x2_sfafft,avx2gfni,hqc-5,cycles,82463,83129
+hqc_official,avx2,hqc-1,cycles,27022,27299.7
+hqc_official,avx2,hqc-3,cycles,78773,79554.7
+hqc_official,avx2,hqc-5,cycles,193365,194844

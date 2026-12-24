@@ -1,0 +1,19 @@
+
+*********************
+**** HQC-256-256 ****
+*********************
+
+N: 57637   N1: 90   N2: 640   OMEGA: 131   OMEGA_R: 149   Failure rate: 2^-256   Sec: 256 bits
+ PK: 7237:7237 bytes SK: 7333:7333 bytesCPK: 72773 bytesCSK: 105637 bytes
+
+
+secret1: cc5d11917a9930d53d53e6b02af255b45bda46529168159170253f48a656ca
+secret2: cc5d11917a9930d53d53e6b02af255b45bda46529168159170253f48a656ca
+
+TEST [1000] PASSED
+    keygen cycles = 1932973
+       enc cycles = 3338181
+       dec cycles = 5632966
+  c_keygen cycles = 2400227
+     c_enc cycles = 2430108
+     c_dec cycles = 4168458
